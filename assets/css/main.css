@@ -3872,3 +3872,8 @@ body.absolute_header .breadcrumb_area {
 }
 
 /* END: Modal CSS */
+
+/* Wide (16:9) portfolio cover, e.g. MoSAM Vendora */
+.portfolio-box .image-box.image-box--wide {
+	aspect-ratio: 16 / 9;
+}
