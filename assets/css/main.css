@@ -3877,3 +3877,15 @@ body.absolute_header .breadcrumb_area {
 .portfolio-box .image-box.image-box--wide {
 	aspect-ratio: 16 / 9;
 }
+
+/* Darker hover overlay on "Our Recent Works" cards so the white text is readable */
+.portfolio-box .portfolio-item .content-box {
+	background: #0d3b1e;
+	background: linear-gradient(260deg, #0a2e17 0%, #14532d 100%);
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+.portfolio-box .portfolio-item .content-box .portfolio-title,
+.portfolio-box .portfolio-item .content-box p,
+.portfolio-box .portfolio-item .content-box i {
+	color: #ffffff;
+}
