@@ -57,7 +57,7 @@ No setup required. Simply open the `index.html` file in a browser or upload the 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/MoinJanjua/SharixVision.git
+git clone https://github.com/MoinJanjua/MosamInnovations.git
 ```
 2. Open `index.html` in your browser.
 
