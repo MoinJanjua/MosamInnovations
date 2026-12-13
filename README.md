@@ -57,13 +57,14 @@ No setup required. Simply open the `index.html` file in a browser or upload the 
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Ateeq1997/MosamInnovations-Website.git
-Open index.html in your browser.
+git clone https://github.com/MoinJanjua/SharixVision.git
+```
+2. Open `index.html` in your browser.
 
-👤 Author
-Ateeq ur Rehman
-GitHub Profile
-Email: ateeqhizb97@gmail.com
+## 👤 Author
+Moin Janjua
+[GitHub Profile](https://github.com/MoinJanjua)
+Email: janjuamoin9@gmail.com
 
 ## 📸 Screenshots
 Here is the some Screenshots , If you want to see it just copy the linmk of screenshot and paste in Browser.
